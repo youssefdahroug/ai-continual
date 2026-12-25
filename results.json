@@ -1,0 +1,161 @@
+{
+ "replay_selection": {
+  "grid": [
+   {
+    "replay_per_class": 0,
+    "val_avg_accuracy": 0.1966,
+    "val_task1_accuracy": 0.0,
+    "seconds": 4.2
+   },
+   {
+    "replay_per_class": 10,
+    "val_avg_accuracy": 0.6071,
+    "val_task1_accuracy": 0.6861,
+    "seconds": 6.0
+   },
+   {
+    "replay_per_class": 20,
+    "val_avg_accuracy": 0.7407,
+    "val_task1_accuracy": 0.7574,
+    "seconds": 6.0
+   },
+   {
+    "replay_per_class": 40,
+    "val_avg_accuracy": 0.8327,
+    "val_task1_accuracy": 0.8922,
+    "seconds": 5.8
+   },
+   {
+    "replay_per_class": 80,
+    "val_avg_accuracy": 0.9012,
+    "val_task1_accuracy": 0.939,
+    "seconds": 5.8
+   }
+  ],
+  "chosen": 80
+ },
+ "final": {
+  "naive": {
+   "final_per_task": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.9829
+   ],
+   "final_avg": 0.1966,
+   "task1_after_task1": 1.0,
+   "forgetting_task1": 1.0,
+   "matrix": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.9804,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.9979,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.9985,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.9829
+    ]
+   ],
+   "seconds": 4.1
+  },
+  "replay_80perclass": {
+   "final_per_task": [
+    0.939,
+    0.8976,
+    0.7924,
+    0.9018,
+    0.9753
+   ],
+   "final_avg": 0.9012,
+   "task1_after_task1": 1.0,
+   "forgetting_task1": 0.061,
+   "matrix": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.9664,
+     0.9892,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.9631,
+     0.9153,
+     0.9931,
+     0.0,
+     0.0
+    ],
+    [
+     0.9154,
+     0.8663,
+     0.8714,
+     0.9945,
+     0.0
+    ],
+    [
+     0.939,
+     0.8976,
+     0.7924,
+     0.9018,
+     0.9753
+    ]
+   ],
+   "seconds": 5.8
+  },
+  "joint_upper_bound": {
+   "final_per_task": [
+    0.9891,
+    0.9804,
+    0.9685,
+    0.9728,
+    0.9708
+   ],
+   "final_avg": 0.9763,
+   "task1_after_task1": null,
+   "forgetting_task1": null,
+   "matrix": [
+    [
+     0.9891,
+     0.9804,
+     0.9685,
+     0.9728,
+     0.9708
+    ]
+   ],
+   "seconds": 18.4
+  }
+ }
+}
